@@ -26,7 +26,7 @@ export default function GlowBall() {
         className="relative w-[46vw] h-[46vw] max-w-[560px] max-h-[560px] min-w-[320px] min-h-[320px] rounded-full"
         style={{
           background:
-            "radial-gradient(circle at 35% 35%, rgba(255,217,138,0.55) 0%, rgba(245,185,66,0.28) 38%, rgba(245,185,66,0.08) 62%, transparent 75%)",
+            "radial-gradient(circle at 35% 35%, rgba(255,220,150,0.5)   // 0.35 — ещё тише, 0.6 — ярче  // поставь 1 — будет максимально сочно   // 0.35 — ещё тише, 0.6 — ярче  // первое значение — ядро, крути вниз до 0.15 0%, rgba(245,185,66,0.28) 38%, rgba(245,185,66,0.08) 62%, transparent 75%)",
           filter: "blur(60px)",
         }}
       >
